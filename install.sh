@@ -24,7 +24,7 @@
     cd -- "$work"
     printf 'Скачиваю пакет HOPP b55296c…\n'
     curl --proto '=https' -fL --progress-bar -o release.tar.gz -- "$archive_url"
-    printf '%s  release.tar.gz\n' '573db849f0c55e067319e7887f5778fba4c8205e34f9c5fcd01acaff7933da0f' | sha256sum --check --strict
+    printf '%s  release.tar.gz\n' '16ca08534571e0a4277c40bda36d688cbe38cfb06a349c432209e7fa9b8089ac' | sha256sum --check --strict
 
     mkdir release
     tar -xzf release.tar.gz -C release
