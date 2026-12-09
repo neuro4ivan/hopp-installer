@@ -22,9 +22,9 @@
     work=$(mktemp -d)
     trap 'rm -rf -- "$work"' EXIT
     cd -- "$work"
-    printf 'Скачиваю пакет HOPP b55296c…\n'
+    printf 'Скачиваю пакет HOPP…\n'
     curl --proto '=https' -fL --progress-bar -o release.tar.gz -- "$archive_url"
-    printf '%s  release.tar.gz\n' 'a0e1c1ccde8017566daf4eabb283cb29eb443d7c8813157ff9e2a0b6a0f1cff0' | sha256sum --check --strict
+    printf '%s  release.tar.gz\n' 'c21e81a20f2ad2a2b613fce70e156d066c2e29e3cd1a4087f1b78810235eb5a6' | sha256sum --check --strict
 
     mkdir release
     tar -xzf release.tar.gz -C release
