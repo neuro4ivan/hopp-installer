@@ -25,8 +25,10 @@
     printf 'Скачиваю пакет HOPP…\n'
     curl --proto '=https' -fL --progress-bar -o release.tar.gz -- "$archive_url"
 
+    printf '%s\n' 'Пакет загружен. Распаковываю архив…'
     mkdir release
-    tar -xzf release.tar.gz -C release
+    tar --no-same-owner --no-same-permissions -xzf release.tar.gz -C release
     cd release
+    printf '%s\n' 'Запускаю установщик HOPP…'
     bash ./install.sh </dev/tty
 }
